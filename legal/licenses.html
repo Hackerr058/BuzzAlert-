@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Licenses and attribution · BuzAlert</title>
+<meta name="description" content="Open data and software licenses used by BuzAlert.">
+<meta name="theme-color" content="#12141c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%2300d4ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Cpath d='M32 14a12 12 0 0 0-12 12c0 14-6 18-6 18h36s-6-4-6-18a12 12 0 0 0-12-12zM28 48a4 4 0 0 0 8 0' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/legal/legal.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="/">BuzAlert</a>
+  <nav><a href="/legal/privacy" class="nav-privacy"><a href="/legal/privacy">Privacy</a></a><a href="/legal/terms" class="nav-terms"><a href="/legal/terms">Terms</a></a><a href="/legal/licenses" class="nav-licenses"><strong>Licenses</strong></a><a href="/legal/delete-account" class="nav-delete-account"><a href="/legal/delete-account">Delete account</a></a></nav>
+  <label class="lang"><span class="sr">Language</span>
+    <select id="lang-select"><option value="en">English</option></select>
+  </label>
+</header>
+<main>
+<section class="legal-doc" data-lang="en">
+<h1>Licensing and attribution</h1>
+<p>Last updated: 5 December 2026.</p>
+<h2>1. App code</h2>
+<p>BuzAlert&#39;s own source code and assets are <strong>proprietary</strong>. Copyright <strong>Team
+BeDevMI</strong>, all rights reserved, unless the owner adopts a different licence in
+writing. No open-source licence is granted for the app&#39;s own code.</p>
+<p>The private repository contains third-party packages under their own licences.
+Those licences continue to apply to the third-party code; the proprietary notice
+does not override them.</p>
+<p>If the owner later chooses an open-source licence, replace this section and add
+the actual licence file and SPDX identifier. Do not describe the app as
+open source before that happens.</p>
+<h2>2. OpenStreetMap data and tiles</h2>
+<p><strong>Stop data.</strong> Bus-stop data is imported from OpenStreetMap via the Overpass API
+(<code>data/scripts/import_osm_stops.py</code>). It is © OpenStreetMap contributors and
+licensed under the <strong>Open Database License (ODbL) 1.0</strong>:
+<a href="https://www.openstreetmap.org/copyright">https://www.openstreetmap.org/copyright</a></p>
+<p><strong>Map tiles.</strong> The app uses OpenStreetMap raster tiles. The tiles are ©
+OpenStreetMap contributors and subject to the OSM tile usage policy
+(<a href="https://operations.osmfoundation.org/policies/tiles/">https://operations.osmfoundation.org/policies/tiles/</a>) in addition to the data
+licence. The public tile servers are shared infrastructure; do not bulk-download
+or use them in a way that violates the policy. A commercial tile host or
+self-hosted tiles would need their own attribution and terms.</p>
+<p><strong>Attribution required.</strong> Show <strong>&quot;© OpenStreetMap contributors&quot;</strong> wherever the
+data or tiles are shown, with a link to
+<a href="https://www.openstreetmap.org/copyright">https://www.openstreetmap.org/copyright</a>. The app currently shows the attribution
+on the map and in the zone picker; the landing site must show it too if it
+displays OSM-derived maps or data.</p>
+<p><strong>ODbL note.</strong> ODbL can impose share-alike obligations on a publicly used
+derivative database. BuzAlert displays OSM-derived stop data and tiles; keep the
+attribution and do not strip notices. Whether the stop table or a future export
+triggers share-alike is a legal question for the owner/reviewer; do not assume it
+does not.</p>
+<h2>3. Municipality boundaries (Statbel / belgium-topojson)</h2>
+<p><code>data/municipalities-belgium.geojson</code> contains 565 Belgian municipality
+boundaries with NIS codes and Dutch/French names.</p>
+<ul>
+<li>Source: <a href="https://github.com/bmesuere/belgium-topojson">bmesuere/belgium-topojson</a>,
+generated from Statbel open data.</li>
+<li>Licence: <strong>CC0 1.0</strong> (public-domain dedication). Attribution to Statbel is
+appreciated and is recorded in <code>data/README.md</code> and
+<code>docs/architecture/DATABASE.md</code>.</li>
+<li>The app never reads the geometry directly; <code>search_cities</code> and
+<code>search_provinces</code> return names and counts, and the boundary table stays
+server-side.</li>
+<li>CC0 does not require attribution, but keep the source note for provenance.</li>
+</ul>
+<h2>4. Flutter, Dart and packages</h2>
+<ul>
+<li><strong>Flutter</strong> and <strong>Dart</strong> are licensed under the <strong>BSD-3-Clause</strong> licence.</li>
+<li>Flutter packages used by the app have their own licences (MIT, BSD, Apache-2.0
+and others). The authoritative list is the generated licence registry from the
+Flutter tool and the package metadata in <code>mobile/pubspec.lock</code>.</li>
+<li>The app should expose Flutter&#39;s generated licence registry (for example via
+<code>showLicensePage</code> / <code>LicenseRegistry</code>) from an About or legal screen. Verify
+the release build includes it before publishing; do not ship third-party code
+without its required notices.</li>
+<li>When adding or removing packages, re-check the registry and update this file
+if a licence obligation changes.</li>
+</ul>
+<h2>5. Services, not open-source assets</h2>
+<p>The following are <strong>services</strong> governed by their own terms, not open-source
+assets bundled with the app:</p>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Role</th>
+<th>Terms/licence note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Supabase</td>
+<td>Database, Auth, Realtime, Edge Functions</td>
+<td>Supabase terms and standard DPA; EU West (Ireland), Free plan</td>
+</tr>
+<tr>
+<td>Google Firebase Cloud Messaging</td>
+<td>Push delivery</td>
+<td>Google APIs terms and Firebase terms</td>
+</tr>
+<tr>
+<td>Sentry</td>
+<td>Error diagnostics, only if DSN enabled</td>
+<td>Sentry terms and DPA; first Android release has no DSN; confirm region/DPA if enabled</td>
+</tr>
+<tr>
+<td>PostHog</td>
+<td>Planned analytics, <strong>not enabled</strong></td>
+<td>PostHog terms if enabled; do not list as current</td>
+</tr>
+<tr>
+<td>Vercel</td>
+<td>Hosting for <code>buzalert.site</code> and legal pages</td>
+<td>Vercel terms and DPA</td>
+</tr>
+<tr>
+<td>GitHub Actions</td>
+<td>Build/test CI</td>
+<td>GitHub terms; no production user data</td>
+</tr>
+<tr>
+<td>Google Forms</td>
+<td>External feedback form</td>
+<td>Google terms and privacy policy</td>
+</tr>
+</tbody></table>
+<p>Listing a service here does not grant any licence to its software. Some
+providers also publish open-source SDKs; the SDK&#39;s own licence applies to that
+code, while the service terms apply to the hosted service. Do not copy service
+code into the app without checking its licence.</p>
+<h2>6. GTFS and transit-agency data</h2>
+<p><strong>GTFS is not imported.</strong> BuzAlert does not currently use GTFS static or
+real-time feeds, and does not redistribute transit-agency data. The <code>stops</code>
+table has <code>source</code>/<code>external_ref</code> columns prepared for a future GTFS import, but
+no GTFS rows are present.</p>
+<p>A future GTFS import (Wave 2 W2.12) requires a separate licence and attribution
+review per agency before import. Do not add GTFS data to the repository or the
+app without that review.</p>
+<h2>7. Names and marks</h2>
+<p>BuzAlert is not affiliated with De Lijn or any other transport company. De Lijn
+and other transport names/marks belong to their owners. Use them only in factual
+statements such as &quot;not affiliated with De Lijn&quot; and in the disclaimer. Do not
+use logos, official branding, screenshots of official apps or wording that
+suggests endorsement. Have the store listing and site copy reviewed for
+trademark/nominative-use issues before release.</p>
+<h2>8. Recordkeeping</h2>
+<ul>
+<li>Keep this file updated when data sources, map tiles, packages or services
+change.</li>
+<li>Keep the attribution strings in the app and on the site in sync.</li>
+<li>Keep the OSM copyright link working.</li>
+<li>Keep the Flutter licence registry reachable in the release build.</li>
+<li>If the app code licence changes, update section 1 and add the licence file.</li>
+<li>If GTFS, a commercial tile host, photo storage or analytics is added, update
+this file and the privacy policy before release.</li>
+</ul>
+
+</section>
+</main>
+<footer>
+  <span>© 2026 Team BeDevMI</span>
+  <span><a href="/legal/privacy">Privacy</a> · <a href="/legal/terms">Terms</a> · <a href="/legal/licenses">Licenses</a> · <a href="/legal/delete-account">Delete account</a></span>
+</footer>
+<script>
+(function () {
+  var select = document.getElementById('lang-select');
+  var docs = Array.prototype.slice.call(document.querySelectorAll('.legal-doc'));
+  function apply(lang) {
+    var supported = docs.some(function (d) { return d.dataset.lang === lang; });
+    if (!supported) lang = 'en';
+    docs.forEach(function (d) { d.hidden = d.dataset.lang !== lang; });
+    select.value = lang;
+    document.documentElement.lang = lang;
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('ba_lang'); } catch (e) {}
+  var query = new URLSearchParams(location.search).get('lang');
+  var browser = (navigator.language || 'en').slice(0, 2);
+  apply(query || saved || browser || 'en');
+  select.addEventListener('change', function () {
+    apply(select.value);
+    try { localStorage.setItem('ba_lang', select.value); } catch (e) {}
+    var url = new URL(location.href);
+    url.searchParams.set('lang', select.value);
+    history.replaceState(null, '', url);
+  });
+})();
+</script>
+</body>
+</html>

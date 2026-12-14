@@ -1,0 +1,1339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy policy · BuzAlert</title>
+<meta name="description" content="How BuzAlert handles data.">
+<meta name="theme-color" content="#12141c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%2300d4ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Cpath d='M32 14a12 12 0 0 0-12 12c0 14-6 18-6 18h36s-6-4-6-18a12 12 0 0 0-12-12zM28 48a4 4 0 0 0 8 0' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/legal/legal.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="/">BuzAlert</a>
+  <nav><a href="/legal/privacy" class="nav-privacy"><strong>Privacy</strong></a><a href="/legal/terms" class="nav-terms"><a href="/legal/terms">Terms</a></a><a href="/legal/licenses" class="nav-licenses"><a href="/legal/licenses">Licenses</a></a><a href="/legal/delete-account" class="nav-delete-account"><a href="/legal/delete-account">Delete account</a></a></nav>
+  <label class="lang"><span class="sr">Language</span>
+    <select id="lang-select"><option value="en">English</option><option value="nl">Nederlands</option><option value="fr">Français</option></select>
+  </label>
+</header>
+<main>
+<section class="legal-doc" data-lang="en">
+<h1>BuzAlert — Privacy Policy</h1>
+<p>Last updated: 5 December 2026 · Version 1.0, 5 December 2026.</p>
+<h2>1. Who we are</h2>
+<p>BuzAlert is a community app for reporting public-transport events at bus stops
+in Flanders, Belgium. It is operated by <strong>Team BeDevMI</strong>, Merelbeke-Melle,
+East-Flanders, Belgium (&quot;we&quot;, &quot;us&quot;). Privacy contact: <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>.</p>
+<p>We are the controller for the personal data described in this policy. Some
+third parties named below process data under their own terms (for example,
+Google for the external feedback form, or an app store for its own data).
+BuzAlert is not affiliated with De Lijn or any other transport company.</p>
+<p>This policy applies to the BuzAlert mobile app and the BuzAlert pages on
+<code>buzalert.site</code>. It does not apply to third-party sites, app stores or services
+you reach through links.</p>
+<h2>2. The short version</h2>
+<ul>
+<li>You can use BuzAlert without giving an email. An anonymous account is created
+for your device.</li>
+<li>You can optionally link an email and password to keep the same account across
+devices. We do not merge accounts.</li>
+<li>Your precise device location is never uploaded. Nearby results use the centre
+of the map area snapped to a roughly 153 m cell. That is approximate location,
+used only for the request and not stored as a user location.</li>
+<li>Alerts and reviews are public community content. Do not put personal data in
+them.</li>
+<li>We do not sell data, show ads, use an advertising identifier, or track you
+across apps or websites.</li>
+<li>You can delete your account and app data in the app. Pseudonymous moderation
+audit rows may remain for up to 12 months.</li>
+<li>We use service providers to run the service: Supabase (EU West, Ireland; Free
+plan), Google Firebase Cloud Messaging, OpenStreetMap tile servers, Vercel and
+GitHub Actions, plus Sentry only when error diagnostics are enabled in the
+build.</li>
+</ul>
+<p>This summary is not a substitute for the rest of the policy.</p>
+<h2>3. Data we process</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>What it includes</th>
+<th>Why we use it</th>
+<th>Legal basis</th>
+<th>Retention</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Account and sign-in</td>
+<td>Anonymous account ID; session token on your device; if you link an email: email address and a password hash held by Supabase Auth.</td>
+<td>Create and secure your account; sign you in; keep your alerts, reviews and settings attached to the same account.</td>
+<td>Contract.</td>
+<td>Until you delete your account. The session token stays on your device until you sign out or it expires.</td>
+</tr>
+<tr>
+<td>Alerts</td>
+<td>Type (controller, departed, not running, other); stop; the stop&#39;s public coordinates and geohash cells; timestamps; status; confirmation and report counts; optional direction, line and note; controller count and general appearance.</td>
+<td>Show time-limited alerts on the map; calculate confidence; let users confirm or report; moderate abuse.</td>
+<td>Contract; legitimate interests (trust and safety).</td>
+<td>Active for 20/10/45/30 minutes depending on type; rows deleted after 14 days.</td>
+</tr>
+<tr>
+<td>Confirmations and alert reports</td>
+<td>Alert ID, your account ID, confirmation or report reason, optional report note, timestamp, report status.</td>
+<td>Let users confirm an alert; let users report false or inappropriate alerts; apply thresholds and moderation.</td>
+<td>Contract; legitimate interests (trust and safety).</td>
+<td>Deleted with the alert (at the latest 14 days after the alert is created) or with your account, whichever is earlier.</td>
+</tr>
+<tr>
+<td>Reviews and review reports</td>
+<td>1–5 stars, public display name, optional public text, timestamps; reports on reviews (reason, reporter ID, status).</td>
+<td>Provide public reviews; let users report abuse; moderate reviews.</td>
+<td>Contract (reviews); legitimate interests (moderation and safety).</td>
+<td>A review until you delete your account or we hide/remove it. Reports until handled, the review is deleted, or your account is deleted.</td>
+</tr>
+<tr>
+<td>Notification settings, zones and push</td>
+<td>Province, city, radius and map-spot zones (your own spot is snapped to about 1 km); followed stops; notification type settings; hourly and daily budgets; quiet hours; FCM token, platform and app version; sent-notification ledger.</td>
+<td>Deliver only the alerts you asked for; avoid duplicate or excessive push; enforce budgets and quiet hours.</td>
+<td>Consent (notification permission and your choices); contract (delivery).</td>
+<td>Settings and zones until you remove them or delete your account. Push token until invalid or account deletion. Ledger 30 days.</td>
+</tr>
+<tr>
+<td>Approximate location for nearby results</td>
+<td>Centre of the map area you are viewing, snapped to a roughly 153 m geohash cell, sent with your account ID.</td>
+<td>Return nearby stops and alerts for the area you are viewing; apply the nearby rate limit.</td>
+<td>Contract (the nearby feature you request). The device location permission itself is consent at OS level.</td>
+<td>Approximate location, used as ephemeral request data. Not stored as a user location. Provider logs may still process IP address and request metadata for their standard periods.</td>
+</tr>
+<tr>
+<td>Rate-limit counters</td>
+<td>Account ID, counter type, window start, count.</td>
+<td>Prevent spam, flooding, scraping and abuse.</td>
+<td>Legitimate interests (security and abuse prevention).</td>
+<td>48 hours.</td>
+</tr>
+<tr>
+<td>Reputation record</td>
+<td>Private score (0–100, neutral 50) and a record of events that are only added, never edited (user ID, optional alert ID, change, reason, timestamp). Not shown to other users.</td>
+<td>Weight confirmations by reporter reliability; reduce the effect of abusive accounts. It does not auto-ban.</td>
+<td>Legitimate interests (trust and safety).</td>
+<td>Until you delete your account; events are deleted with the account.</td>
+</tr>
+<tr>
+<td>Moderation records</td>
+<td>Moderator ID, action, target type and ID, optional reason, timestamp; pseudonymous account IDs, no email.</td>
+<td>Audit moderator actions; accountability; handle appeals and abuse.</td>
+<td>Legitimate interests (safety and accountability); legal obligation where applicable.</td>
+<td>12 months, then deleted unless needed for an ongoing investigation or legal claim.</td>
+</tr>
+<tr>
+<td>Developer access records (if used)</td>
+<td>Redeemed code ID, your account ID, timestamp; codes are stored hashed.</td>
+<td>Control access to developer tools; prevent code reuse.</td>
+<td>Contract; legitimate interests (access control).</td>
+<td>Until you delete your account or we delete/revoke the code.</td>
+</tr>
+<tr>
+<td>Error diagnostics (only when enabled in the build)</td>
+<td>Crash or error event, stack trace, app version, device and OS type. Configured not to attach the account ID or default PII; screenshots, screen hierarchy, URL queries and request contents are disabled or scrubbed.</td>
+<td>Diagnose crashes and keep the app stable and secure.</td>
+<td>Legitimate interests (stability and security).</td>
+<td>Per Sentry project settings, confirmed before enabling. The first Android release does not enable error diagnostics; a later build may.</td>
+</tr>
+<tr>
+<td>Feedback form (external)</td>
+<td>Whatever you choose to submit in the Google Form. The app does not send feedback data.</td>
+<td>Receive and act on your feedback.</td>
+<td>Consent / your request; Google&#39;s terms apply to the form.</td>
+<td>At most 12 months, then deleted.</td>
+</tr>
+<tr>
+<td>Technical connection data</td>
+<td>IP address, user agent and request metadata processed by Supabase, Google FCM, OpenStreetMap tile servers, Vercel or Sentry as part of normal networking.</td>
+<td>Deliver and secure the service; diagnose failures; prevent abuse.</td>
+<td>Legitimate interests (security and operations).</td>
+<td>Per provider settings; we do not control the exact period.</td>
+</tr>
+</tbody></table>
+<p>We receive most of this data from you when you use the app. Technical connection
+data and crash diagnostics come from your device and our providers. We do not buy
+personal data or receive it from data brokers.</p>
+<p>Other users see confirmation and report counts, not who confirmed or reported.
+The author of an alert is not shown to other users. Moderation records are
+visible only to authorised moderators.</p>
+<p>Alert content may incidentally refer to staff or other people. We ask users not
+to identify anyone. We rely on our legitimate interest in providing community
+transport information and we moderate misuse.</p>
+<h3>What we do not collect</h3>
+<ul>
+<li><strong>Precise device location.</strong> Raw GPS or network coordinates stay on your
+device. We only receive the snapped map-area cell described above.</li>
+<li><strong>Background location.</strong> The app does not request background location and does
+not track you when it is closed.</li>
+<li><strong>Contacts, calendar, photos, videos, microphone or camera.</strong> The app does not
+request these permissions.</li>
+<li><strong>Health, fitness, financial or payment data.</strong> The app has no paid features
+and no payment flow.</li>
+<li><strong>Advertising identifiers or cross-app tracking.</strong> No IDFA, GAID, advertising
+SDK, tracking pixel or ATT prompt.</li>
+<li><strong>Marketing email.</strong> If you link an email, we use it for account confirmation,
+account recovery when enabled, and service messages, not for marketing.</li>
+<li><strong>Cookies in the app.</strong> The app does not use cookies. The legal pages do not
+currently use advertising or analytics cookies.</li>
+<li><strong>Feedback data in the app.</strong> The feedback tab opens an external Google Form;
+the app stores no feedback answers.</li>
+<li><strong>Current product analytics.</strong> PostHog EU Cloud is the chosen provider but is
+<strong>not enabled</strong> in this release. It is not part of the processing table above.</li>
+</ul>
+<h2>4. Why we use data and on what legal basis</h2>
+<p><strong>Contract (Article 6(1)(b) GDPR).</strong> We need most of this data to provide the
+service you ask for: the account, alerts, confirmations, reports, reviews,
+notification zones, preferences and push delivery. If you do not provide it, we
+cannot provide those features.</p>
+<p><strong>Legitimate interests (Article 6(1)(f) GDPR).</strong> We use data to prevent spam,
+fraud and abuse; to moderate content; to calculate private reputation and alert
+confidence; to secure and debug the service; and to establish or defend legal
+claims. We balance these interests against your rights. You can object at any
+time (see section 11); we will stop unless we have compelling legitimate grounds
+or a legal need to continue.</p>
+<p><strong>Consent (Article 6(1)(a) GDPR).</strong> We rely on consent for the device location
+permission and, where required, for push notifications. You choose your
+notification zones and types, and you can turn them off. You can withdraw
+consent in the device settings (location and notifications) or by changing your
+notification choices in the app; withdrawal does not affect processing that
+happened before it. Optional feedback through the external form is provided at
+your request.</p>
+<p><strong>Legal obligation (Article 6(1)(c) GDPR).</strong> We may process data where we must
+comply with the law, a court order or a lawful request from an authority, and to
+keep records of breach handling or moderation where required.</p>
+<p>We do not use your data for advertising, marketing, profiling for advertising, or
+automated decisions that produce legal or similarly significant effects. Private
+reputation weights confirmation confidence, but moderators decide removal,
+suspension and bans; there are no automatic bans based on the score.</p>
+<h2>5. Location and nearby results</h2>
+<p>The app asks for foreground location permission so it can show your position on
+the map and centre nearby results. If you deny or revoke permission, you can
+still use the map manually; nearby results will follow the map area instead.</p>
+<p>Your precise coordinates stay on your device. When you load nearby stops or
+alerts, the app sends the centre of the map area, snapped to a geohash cell of
+roughly 153 m, together with your account ID. We use that cell to answer the
+query and apply the nearby rate limit. This is approximate location. It is
+ephemeral request data: we do not write it to a location-history table, we do not
+store it as a user location, and we do not use it to build a profile of where you
+go. Provider logs may still process IP address and request metadata for their
+standard periods, as described in section 7.</p>
+<p>Alert positions are the public coordinates of the bus stop, snapped to the
+stop&#39;s cell, not your position. If you choose a map-spot notification zone, the
+app snaps that chosen spot to about 1 km before storing it. A spot zone is a
+place you chose, not a record of your device location.</p>
+<h2>6. Public content and reviews</h2>
+<p>Alerts are visible to nearby users and may be shown in the app&#39;s map and alert
+sheets. Reviews are public: other users can see your star rating, display name
+and review text, and we may show reviews on <code>buzalert.site</code>. Your display name is
+public; you can use a pseudonym. Do not use your full name, email, phone number,
+address or other personal data in public content.</p>
+<p>Reviews are validated to reject links, email addresses and phone numbers. We may
+remove or hide content that breaks these rules, and you can report reviews and
+alerts in the app. Public content can be copied or indexed by others. If you
+delete your account, we remove your content from the service, but we cannot
+remove copies that other people already made.</p>
+<h2>7. Who we share with</h2>
+<p>We use service providers to run BuzAlert. They process data on our instructions
+or under their own terms, as noted. We do not sell personal data, and we do not
+share it for cross-context behavioural advertising.</p>
+<table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>Role</th>
+<th>Data</th>
+<th>Location and transfer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Supabase</td>
+<td>Database, authentication, realtime and Edge Functions. Processor.</td>
+<td>Account ID, email and password hash (Auth), alerts, reviews, confirmations, reports, zones, preferences, push tokens, moderation records.</td>
+<td>EU West (Ireland), Free plan. Supabase&#39;s standard data-processing terms apply; we do not have a signed bespoke data-processing agreement. The Free plan has no automated backups and the project can pause after inactivity.</td>
+</tr>
+<tr>
+<td>Google Firebase Cloud Messaging</td>
+<td>Push delivery. Processor.</td>
+<td>FCM token, platform, app version and an alert message containing only data (type, stop name and ID, alert ID).</td>
+<td>Google; transfers under Google&#39;s terms and safeguards.</td>
+</tr>
+<tr>
+<td>OpenStreetMap tile servers</td>
+<td>Map tiles. Third-party service, not a processor for your account data.</td>
+<td>IP address and tile requests; no account ID.</td>
+<td>OSM Foundation and its CDN; attribution required.</td>
+</tr>
+<tr>
+<td>Sentry (only when enabled in the build)</td>
+<td>Error diagnostics. Processor.</td>
+<td>Crash/error event, stack trace, app version, device and OS type; configured not to attach the account ID or default PII, with screenshots, screen hierarchy, URL queries and request contents disabled or scrubbed.</td>
+<td>Only when error diagnostics are enabled in the build. The first Android release does not enable them; a later build may. EU region and data-processing terms to be confirmed before enabling.</td>
+</tr>
+<tr>
+<td>Vercel</td>
+<td>Hosting for <code>buzalert.site</code> and the legal pages. Processor for site logs.</td>
+<td>IP address, user agent, requested URL and standard request logs.</td>
+<td>Vercel; transfers under its terms and safeguards.</td>
+</tr>
+<tr>
+<td>GitHub Actions</td>
+<td>Build and test CI. Build infrastructure; no production user data.</td>
+<td>Source code, build logs and CI secrets; no production account data.</td>
+<td>GitHub; no user data transfer intended.</td>
+</tr>
+<tr>
+<td>Google Forms</td>
+<td>External feedback form. Separate Google service.</td>
+<td>Whatever you choose to submit; the app sends nothing.</td>
+<td>Google&#39;s terms and privacy policy apply after you leave the app. Responses are kept for at most 12 months.</td>
+</tr>
+<tr>
+<td>App stores (Google Play, Apple App Store)</td>
+<td>Distribution and store services. Separate controllers for their own data.</td>
+<td>Install, store and diagnostic data under their policies; no payment data because the app is free.</td>
+<td>Google/Apple terms.</td>
+</tr>
+</tbody></table>
+<p>We may also disclose data if the law requires it, if a court or authority orders
+it, or if we need to protect our rights, users or the public. We do not share
+data with data brokers.</p>
+<p>Supabase Auth sends account confirmation emails through the email provider
+configured in our Supabase project. Supabase&#39;s terms apply to that delivery.</p>
+<p>Our contact and privacy mailbox is hosted by Google (Gmail). If you email us,
+Google processes the message and your email address under Google&#39;s terms and
+privacy policy.</p>
+<h2>8. International transfers</h2>
+<p>Supabase hosts the database in the EU West region (Ireland). Some providers are
+based in the United States or operate globally, including Google, Sentry, Vercel
+and the OpenStreetMap tile CDN. Where personal data is transferred outside the
+EEA, we rely on an adequacy decision (including the EU-US Data Privacy Framework
+where the provider is certified) or the European Commission&#39;s Standard
+Contractual Clauses, together with the provider&#39;s data-processing terms.</p>
+<p>We do not transfer precise device location because we never collect it. The
+snapped map-area cell is sent to our EU-hosted backend; Sentry is configured to
+scrub location fields and URL queries when it is enabled.</p>
+<h2>9. Retention, deletion and your choices</h2>
+<p>The table in section 3 sets out the main retention periods. In addition:</p>
+<ul>
+<li><strong>Alerts</strong> expire automatically and are deleted by a daily cleanup after 14
+days, together with their confirmations, reports and notification ledger rows.</li>
+<li><strong>Push ledger</strong> rows are deleted after 30 days.</li>
+<li><strong>Rate counters</strong> are deleted after 48 hours.</li>
+<li><strong>Reviews</strong> stay until you delete your account or we hide/remove them. The
+current app lets you update your review but not delete it separately; use
+account deletion or contact <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong> if you want it removed.</li>
+<li><strong>Moderation records</strong> may remain after account deletion with pseudonymous
+IDs, for safety, accountability and appeal handling, for 12 months. They are
+then deleted unless needed for an ongoing investigation or legal claim.</li>
+<li><strong>Feedback responses</strong> are kept for at most 12 months.</li>
+<li><strong>The Supabase Free plan has no automated backups.</strong> The project can pause
+after inactivity; while paused, the service is unavailable until resumed. We
+do not rely on backups to restore individual accounts.</li>
+<li><strong>Provider logs</strong> are retained under each provider&#39;s settings; we do not
+control the exact period.</li>
+</ul>
+<p><strong>Delete your account in the app:</strong> Settings → Account → Delete account. This
+hard-deletes the Supabase authentication account (including a linked email and
+password) and your app data: profile, alerts, confirmations, alert reports,
+reviews, review reports, zones, followed stops, preferences, push tokens, rate
+counters and reputation events. Pseudonymous moderation audit rows may remain for
+up to 12 months as described above. Deletion is permanent; deleted content cannot
+be restored.</p>
+<p>You can also:</p>
+<ul>
+<li>turn notification types, zones, budgets and quiet hours on or off in the app;</li>
+<li>revoke location or notification permission in your device settings;</li>
+<li>object to processing based on legitimate interests, or ask us to restrict it;</li>
+<li>ask for a copy of your data or a correction;</li>
+<li>contact <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong> for any request.</li>
+</ul>
+<h2>10. Security</h2>
+<p>Connections to the backend use HTTPS and WSS. Client writes go through
+server-side functions that re-check the rules; the database uses row-level
+security; service-role keys stay on the server. Supabase Auth stores the
+password hash; BuzAlert does not receive or store your plaintext password.
+Developer access codes are stored hashed. Access to moderation and
+administration is restricted, and moderator actions are logged with pseudonymous
+IDs. We use rate limits, validation and abuse thresholds to protect the service.</p>
+<p>No system is completely secure. If a breach is likely to result in a risk to
+your rights and freedoms, we will notify the supervisory authority without undue
+delay, within the deadlines the law requires. If the breach is likely to result
+in a high risk, we will also inform you.</p>
+<h2>11. Your rights</h2>
+<p>If you are in the EEA (or another jurisdiction with similar rules), you have the
+right to:</p>
+<ul>
+<li>access your personal data and receive a copy;</li>
+<li>correct inaccurate data;</li>
+<li>delete your data (&quot;right to be forgotten&quot;);</li>
+<li>restrict processing;</li>
+<li>object to processing based on legitimate interests;</li>
+<li>receive your data in a portable format;</li>
+<li>withdraw consent at any time;</li>
+<li>complain to a supervisory authority.</li>
+</ul>
+<p>To exercise a right, contact <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>. We may need to verify that
+the request relates to your account; for an anonymous account, we may ask you to
+use the in-app deletion path or provide your account ID. We respond within one
+month and may extend by two months for complex requests, telling you why.
+Requests are normally free; we may charge a reasonable fee for manifestly
+unfounded or excessive requests.</p>
+<p>Your rights are not absolute. We may keep data where the law requires it, where
+we need it to establish or defend legal claims, or where it is part of a
+moderation record. We will explain any refusal.</p>
+<p>You can complain to the Belgian Data Protection Authority (APD/GBA),
+Drukpersstraat 35, 1000 Brussels, <code>contact@apd-gba.be</code>, or to your local
+supervisory authority. You can also contact us first; we will try to resolve the
+issue.</p>
+<h2>12. Age</h2>
+<p>You must be at least 13 years old to use BuzAlert. We do not knowingly collect
+personal data from children under 13. We do not run a formal age-verification
+process; we ask users to confirm the minimum age. If you believe a child under 13
+is using the app, contact <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong> and we will delete the account
+and data. If you are under 18, use the app with the involvement and agreement of
+a parent or guardian.</p>
+<h2>13. Changes to this policy</h2>
+<p>We may update this policy. The date at the top and the version line show the
+current text. For material changes, we will post a notice in the app before they
+take effect and, where the law requires it, ask for consent. If you do not agree,
+you can stop using the app and delete your account. We will keep previous
+versions for reference and provide them on request.</p>
+<h2>14. Language versions</h2>
+<p>This policy is published in English, Dutch and French. All three versions are
+equally authentic. No language version is automatically given priority. If there
+is an inconsistency, contact <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>; the version required by the
+applicable consumer law applies.</p>
+<h2>15. Contact</h2>
+<p>Privacy requests: <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>
+General and moderation contact: <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>
+Postal address: Team BeDevMI, Merelbeke-Melle, East-Flanders, Belgium</p>
+<h2>16. Planned analytics (not enabled)</h2>
+<p>PostHog EU Cloud is the chosen provider for privacy-safe product analytics. It is
+<strong>not enabled in this release</strong>. If we enable it, it will be consent-gated and
+off by default, will collect anonymous product events only, and will not use
+autocapture or session replay. It is not in the processing table above and not
+part of the current store data-safety answers. We will update this policy and
+the store forms before enabling it.</p>
+
+</section>
+<section class="legal-doc" data-lang="nl" hidden>
+<h1>BuzAlert — Privacybeleid</h1>
+<p>Laatst bijgewerkt: 5 december 2026 · Versie 1.0, 5 december 2026.</p>
+<h2>1. Wie wij zijn</h2>
+<p>BuzAlert is een community-app voor het melden van gebeurtenissen in het
+openbaar vervoer aan bushaltes in Vlaanderen, België. De app wordt beheerd door
+<strong>Team BeDevMI</strong>, Merelbeke-Melle, Oost-Vlaanderen, België (&quot;wij&quot;, &quot;ons&quot;).
+Privacycontact: <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>.</p>
+<p>Wij zijn de verwerkingsverantwoordelijke voor de persoonsgegevens die in dit
+beleid worden beschreven. Sommige derde partijen hieronder verwerken gegevens
+onder hun eigen voorwaarden (bijvoorbeeld Google voor het externe
+feedbackformulier, of een appstore voor haar eigen gegevens). BuzAlert is niet
+verbonden aan De Lijn of een andere vervoersmaatschappij.</p>
+<p>Dit beleid geldt voor de mobiele BuzAlert-app en de BuzAlert-pagina&#39;s op
+<code>buzalert.site</code>. Het geldt niet voor websites van derden, appstores of diensten
+die je via links bereikt.</p>
+<h2>2. De korte versie</h2>
+<ul>
+<li>Je kunt BuzAlert gebruiken zonder een e-mailadres te geven. Er wordt een
+anoniem account voor je toestel aangemaakt.</li>
+<li>Je kunt optioneel een e-mailadres en wachtwoord aan hetzelfde account koppelen
+om hetzelfde account op meerdere toestellen te gebruiken. We voegen accounts
+niet samen.</li>
+<li>Je exacte toestellocatie wordt nooit geüpload. Resultaten in de buurt gebruiken
+het midden van de kaartweergave, afgerond op een cel van ongeveer 153 m. Dat is
+benaderende locatie, alleen gebruikt voor het verzoek en niet opgeslagen als
+gebruikerslocatie.</li>
+<li>Meldingen en reviews zijn openbare community-inhoud. Zet daar geen
+persoonsgegevens in.</li>
+<li>We verkopen geen gegevens, tonen geen advertenties, gebruiken geen
+advertentie-identifier en volgen je niet over apps of websites heen.</li>
+<li>Je kunt je account en appgegevens in de app verwijderen. Pseudonieme
+moderatie-auditregels kunnen tot 12 maanden bewaard blijven.</li>
+<li>We gebruiken dienstverleners om de dienst te laten werken: Supabase (EU West,
+Ierland; gratis plan), Google Firebase Cloud Messaging,
+OpenStreetMap-tileservers, Vercel en GitHub Actions, en Sentry alleen wanneer
+foutdiagnose in de build is ingeschakeld.</li>
+</ul>
+<p>Deze samenvatting vervangt de rest van het beleid niet.</p>
+<h2>3. Gegevens die we verwerken</h2>
+<table>
+<thead>
+<tr>
+<th>Gegevens</th>
+<th>Wat het bevat</th>
+<th>Waarom we het gebruiken</th>
+<th>Rechtsgrond</th>
+<th>Bewaartermijn</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Account en aanmelding</td>
+<td>Anoniem account-ID; sessietoken op je toestel; als je een e-mail koppelt: e-mailadres en wachtwoordhash bij Supabase Auth.</td>
+<td>Je account aanmaken en beveiligen; je aanmelden; je meldingen, reviews en instellingen aan hetzelfde account koppelen.</td>
+<td>Overeenkomst.</td>
+<td>Tot je je account verwijdert. Het sessietoken blijft op je toestel tot je je afmeldt of het verloopt.</td>
+</tr>
+<tr>
+<td>Meldingen</td>
+<td>Type (controleur, vertrokken, rijdt niet, andere); halte; de openbare coördinaten en geohashcellen van de halte; tijdstempels; status; bevestigings- en rapporttellers; optionele richting, lijn en notitie; aantal controleurs en algemeen uiterlijk.</td>
+<td>Tijdelijke meldingen op de kaart tonen; betrouwbaarheid berekenen; gebruikers laten bevestigen of melden; misbruik modereren.</td>
+<td>Overeenkomst; gerechtvaardigde belangen (vertrouwen en veiligheid).</td>
+<td>Actief gedurende 20/10/45/30 minuten afhankelijk van het type; rijen na 14 dagen verwijderd.</td>
+</tr>
+<tr>
+<td>Bevestigingen en meldingsrapporten</td>
+<td>Alert-ID, je account-ID, bevestigings- of rapportreden, optionele rapportnotitie, tijdstempel, rapportstatus.</td>
+<td>Gebruikers een melding laten bevestigen; valse of ongepaste meldingen laten rapporteren; drempels en moderatie toepassen.</td>
+<td>Overeenkomst; gerechtvaardigde belangen (vertrouwen en veiligheid).</td>
+<td>Verwijderd met de melding (uiterlijk 14 dagen na aanmaak) of met je account, als dat eerder is.</td>
+</tr>
+<tr>
+<td>Reviews en reviewrapporten</td>
+<td>1–5 sterren, openbare weergavenaam, optionele openbare tekst, tijdstempels; rapporten over reviews (reden, melder-ID, status).</td>
+<td>Openbare reviews aanbieden; misbruik laten melden; reviews modereren.</td>
+<td>Overeenkomst (reviews); gerechtvaardigde belangen (moderatie en veiligheid).</td>
+<td>Een review tot je je account verwijdert of wij ze verbergen/verwijderen. Rapporten tot ze behandeld zijn, de review verwijderd is of je account verwijderd is.</td>
+</tr>
+<tr>
+<td>Meldingsinstellingen, zones en push</td>
+<td>Provincie-, stad-, straal- en kaartspotzones (je eigen spot wordt op ongeveer 1 km afgerond); gevolgde haltes; type-schakelaars; uur- en dagbudgetten; stille uren; FCM-token, platform en appversie; log van verzonden meldingen.</td>
+<td>Alleen de meldingen leveren die je vroeg; dubbele of overmatige push vermijden; budgetten en stille uren toepassen.</td>
+<td>Toestemming (meldingstoestemming en je keuzes); overeenkomst (levering).</td>
+<td>Instellingen en zones tot je ze verwijdert of je account verwijdert. Pushtoken tot het ongeldig is of je account verwijdert. Log 30 dagen.</td>
+</tr>
+<tr>
+<td>Benaderende locatie voor resultaten in de buurt</td>
+<td>Midden van je kaartweergave, afgerond op een geohashcel van ongeveer 153 m, samen met je account-ID verzonden.</td>
+<td>Haltes en meldingen in de buurt van het gebied dat je bekijkt tonen; de limiet voor &quot;in de buurt&quot; toepassen.</td>
+<td>Overeenkomst (de functie die je vraagt). De locatietoestemming van het toestel zelf is toestemming op OS-niveau.</td>
+<td>Benaderende locatie, gebruikt als tijdelijke verzoekgegevens. Niet opgeslagen als gebruikerslocatie. Logs van dienstverleners kunnen IP-adres en verzoekmetadata voor hun standaardperiodes verwerken.</td>
+</tr>
+<tr>
+<td>Limiettellers</td>
+<td>Account-ID, type teller, start van het venster, aantal.</td>
+<td>Spam, flooding, scraping en misbruik voorkomen.</td>
+<td>Gerechtvaardigde belangen (beveiliging en misbruikpreventie).</td>
+<td>48 uur.</td>
+</tr>
+<tr>
+<td>Reputatie</td>
+<td>Privéscore (0–100, neutraal 50) en gebeurtenissen die alleen worden toegevoegd en nooit worden bewerkt (gebruikers-ID, optionele alert-ID, wijziging, reden, tijdstempel). Niet aan andere gebruikers getoond.</td>
+<td>Bevestigingen wegen op basis van de betrouwbaarheid van de melder; het effect van misbruikaccounts beperken. Geen automatische bans.</td>
+<td>Gerechtvaardigde belangen (vertrouwen en veiligheid).</td>
+<td>Tot je je account verwijdert; gebeurtenissen worden met het account verwijderd.</td>
+</tr>
+<tr>
+<td>Moderatierecords</td>
+<td>Moderator-ID, actie, doeltype en -ID, optionele reden, tijdstempel; pseudonieme account-ID&#39;s, geen e-mail.</td>
+<td>Moderatoracties auditen; verantwoording; beroepen en misbruik behandelen.</td>
+<td>Gerechtvaardigde belangen (veiligheid en verantwoording); wettelijke verplichting waar van toepassing.</td>
+<td>12 maanden, daarna verwijderd tenzij nodig voor een lopend onderzoek of een juridische claim.</td>
+</tr>
+<tr>
+<td>Ontwikkelaarstoegang (indien gebruikt)</td>
+<td>Ingewisselde code-ID, je account-ID, tijdstempel; codes worden gehasht opgeslagen.</td>
+<td>Toegang tot ontwikkelaarstools controleren; hergebruik van codes voorkomen.</td>
+<td>Overeenkomst; gerechtvaardigde belangen (toegangscontrole).</td>
+<td>Tot je je account verwijdert of wij de code verwijderen of intrekken.</td>
+</tr>
+<tr>
+<td>Foutdiagnose (alleen wanneer ingeschakeld in de build)</td>
+<td>Crash- of foutgebeurtenis, stacktrace, appversie, toestel- en besturingssysteemtype. Geconfigureerd om geen account-ID of standaard-PII toe te voegen; schermafbeeldingen, schermhiërarchie, URL-query&#39;s en inhoud van verzoeken zijn uitgeschakeld of gescrubd.</td>
+<td>Crashes diagnosticeren en de app stabiel en veilig houden.</td>
+<td>Gerechtvaardigde belangen (stabiliteit en beveiliging).</td>
+<td>Volgens de Sentry-projectinstellingen, bevestigd vóór inschakeling. De eerste Android-release schakelt foutdiagnose niet in; een latere build kan dat wel.</td>
+</tr>
+<tr>
+<td>Feedbackformulier (extern)</td>
+<td>Wat je in het Google Form invult. De app verstuurt geen feedbackgegevens.</td>
+<td>Feedback ontvangen en erop reageren.</td>
+<td>Toestemming / je verzoek; de voorwaarden van Google gelden voor het formulier.</td>
+<td>Maximaal 12 maanden, daarna verwijderd.</td>
+</tr>
+<tr>
+<td>Technische verbindingsgegevens</td>
+<td>IP-adres, user agent en verzoekmetadata verwerkt door Supabase, Google FCM, OpenStreetMap-tileservers, Vercel of Sentry als onderdeel van normale netwerking.</td>
+<td>De dienst leveren en beveiligen; fouten diagnosticeren; misbruik voorkomen.</td>
+<td>Gerechtvaardigde belangen (beveiliging en werking).</td>
+<td>Volgens de instellingen van elke dienstverlener; we controleren de exacte termijn niet.</td>
+</tr>
+</tbody></table>
+<p>We ontvangen de meeste gegevens van jou wanneer je de app gebruikt. Technische
+verbindingsgegevens en crashdiagnose komen van je toestel en onze
+dienstverleners. We kopen geen persoonsgegevens en ontvangen ze niet van
+databrokers.</p>
+<p>Andere gebruikers zien aantallen bevestigingen en rapporten, niet wie bevestigde
+of rapporteerde. De auteur van een melding wordt niet aan andere gebruikers
+getoond. Moderatierecords zijn alleen zichtbaar voor bevoegde moderators.</p>
+<p>Meldingsinhoud kan terloops verwijzen naar personeel of andere personen. We
+vragen gebruikers niemand te identificeren. We baseren ons op ons
+gerechtvaardigd belang om community-informatie over openbaar vervoer aan te
+bieden en we modereren misbruik.</p>
+<h3>Wat we niet verzamelen</h3>
+<ul>
+<li><strong>Exacte toestellocatie.</strong> Ruwe GPS- of netwerkcoördinaten blijven op je
+toestel. We ontvangen alleen de afgeronde kaartweergavecel hierboven.</li>
+<li><strong>Achtergrondlocatie.</strong> De app vraagt geen achtergrondlocatie en volgt je niet
+wanneer ze gesloten is.</li>
+<li><strong>Contacten, agenda, foto&#39;s, video&#39;s, microfoon of camera.</strong> De app vraagt deze
+toestemmingen niet.</li>
+<li><strong>Gezondheids-, fitness-, financiële of betalingsgegevens.</strong> De app heeft geen
+betaalde functies en geen betaalflow.</li>
+<li><strong>Advertentie-identifiers of cross-app-tracking.</strong> Geen IDFA, GAID,
+advertentie-SDK, trackingpixel of ATT-prompt.</li>
+<li><strong>Marketing-e-mail.</strong> Als je een e-mail koppelt, gebruiken we die voor
+accountbevestiging, accountherstel wanneer ingeschakeld, en dienstberichten,
+niet voor marketing.</li>
+<li><strong>Cookies in de app.</strong> De app gebruikt geen cookies. De juridische pagina&#39;s
+gebruiken momenteel geen advertentie- of analysecookies.</li>
+<li><strong>Feedbackgegevens in de app.</strong> Het feedbacktabblad opent een extern Google
+Form; de app bewaart geen feedbackantwoorden.</li>
+<li><strong>Huidige productanalytics.</strong> PostHog EU Cloud is de gekozen provider maar is
+<strong>niet ingeschakeld</strong> in deze release. Het maakt geen deel uit van de
+verwerkingstabel hierboven.</li>
+</ul>
+<h2>4. Waarom we gegevens gebruiken en op welke rechtsgrond</h2>
+<p><strong>Overeenkomst (artikel 6(1)(b) AVG).</strong> We hebben de meeste gegevens nodig om de
+dienst te leveren die je vraagt: het account, meldingen, bevestigingen,
+rapporten, reviews, meldingszones, voorkeuren en pushlevering. Als je ze niet
+geeft, kunnen we die functies niet aanbieden.</p>
+<p><strong>Gerechtvaardigde belangen (artikel 6(1)(f) AVG).</strong> We gebruiken gegevens om
+spam, fraude en misbruik te voorkomen; om inhoud te modereren; om een
+privéreputatie en meldingsbetrouwbaarheid te berekenen; om de dienst te
+beveiligen en fouten op te sporen; en om juridische claims vast te stellen of te
+verdedigen. We wegen die belangen af tegen je rechten. Je kunt op elk moment
+bezwaar maken (zie rubriek 11); we stoppen tenzij we dwingende gerechtvaardigde
+gronden of een wettelijke noodzaak hebben om door te gaan.</p>
+<p><strong>Toestemming (artikel 6(1)(a) AVG).</strong> We baseren ons op toestemming voor de
+locatietoestemming van het toestel en, waar vereist, voor pushmeldingen. Je kiest
+je meldingszones en -types en je kunt ze uitzetten. Je kunt toestemming
+intrekken in de toestelinstellingen (locatie en meldingen) of door je
+meldingskeuzes in de app te wijzigen; intrekking heeft geen gevolgen voor
+verwerking die daarvoor is gebeurd. Optionele feedback via het externe formulier
+geef je op jouw verzoek.</p>
+<p><strong>Wettelijke verplichting (artikel 6(1)(c) AVG).</strong> We kunnen gegevens verwerken
+wanneer we moeten voldoen aan de wet, een gerechtelijk bevel of een rechtmatig
+verzoek van een autoriteit, en om records van datalekbehandeling of moderatie te
+bewaren waar dat vereist is.</p>
+<p>We gebruiken je gegevens niet voor advertenties, marketing, profilering voor
+advertenties of geautomatiseerde beslissingen met juridische of vergelijkbare
+significante gevolgen. De privéreputatie weegt de betrouwbaarheid van
+bevestigingen, maar moderators beslissen over verwijdering, schorsing en bans; er
+zijn geen automatische bans op basis van de score.</p>
+<h2>5. Locatie en resultaten in de buurt</h2>
+<p>De app vraagt om locatietoestemming op de voorgrond om je positie op de kaart te
+tonen en resultaten in de buurt te centreren. Als je weigert of de toestemming
+intrekt, kun je de kaart handmatig gebruiken; resultaten in de buurt volgen dan
+het kaartgebied.</p>
+<p>Je exacte coördinaten blijven op je toestel. Wanneer je haltes of meldingen in de
+buurt laadt, stuurt de app het midden van de kaartweergave, afgerond op een
+geohashcel van ongeveer 153 m, samen met je account-ID. We gebruiken die cel om
+de query te beantwoorden en de limiet voor &quot;in de buurt&quot; toe te passen. Dit is
+benaderende locatie. Het zijn tijdelijke verzoekgegevens: we schrijven ze niet
+naar een locatiegeschiedenistabel, we bewaren ze niet als gebruikerslocatie en we
+gebruiken ze niet om een profiel van je verplaatsingen op te bouwen. Logs van
+dienstverleners kunnen nog steeds IP-adres en verzoekmetadata voor hun
+standaardperiodes verwerken, zoals beschreven in rubriek 7.</p>
+<p>Meldingen zijn de openbare coördinaten van de bushalte, afgerond op de cel van de
+halte, niet je positie. Als je een kaartspot-meldingszone kiest, rondt de app die
+gekozen spot af op ongeveer 1 km voordat ze wordt opgeslagen. Een spotzone is een
+plek die je koos, geen registratie van je toestellocatie.</p>
+<h2>6. Openbare inhoud en reviews</h2>
+<p>Meldingen zijn zichtbaar voor gebruikers in de buurt en kunnen op de kaart en in
+meldingsvensters van de app worden getoond. Reviews zijn openbaar: andere
+gebruikers zien je sterren, weergavenaam en reviewtekst, en we kunnen reviews op
+<code>buzalert.site</code> tonen. Je weergavenaam is openbaar; je kunt een pseudoniem
+gebruiken. Gebruik je volledige naam, e-mailadres, telefoonnummer, adres of
+andere persoonsgegevens niet in openbare inhoud.</p>
+<p>Reviews worden gevalideerd om links, e-mailadressen en telefoonnummers te
+weigeren. We kunnen inhoud verwijderen of verbergen die deze regels overtreedt,
+en je kunt reviews en meldingen in de app rapporteren. Openbare inhoud kan door
+anderen worden gekopieerd of geïndexeerd. Als je je account verwijdert,
+verwijderen we je inhoud van de dienst, maar we kunnen kopieën die anderen al
+maakten niet verwijderen.</p>
+<h2>7. Met wie we gegevens delen</h2>
+<p>We gebruiken dienstverleners om BuzAlert te laten werken. Ze verwerken gegevens
+volgens onze instructies of onder hun eigen voorwaarden, zoals vermeld. We
+verkopen geen persoonsgegevens en delen ze niet voor cross-context
+gedragsadvertenties.</p>
+<table>
+<thead>
+<tr>
+<th>Dienstverlener</th>
+<th>Rol</th>
+<th>Gegevens</th>
+<th>Locatie en doorgifte</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Supabase</td>
+<td>Database, authenticatie, realtime en Edge Functions. Verwerker.</td>
+<td>Account-ID, e-mail en wachtwoordhash (Auth), meldingen, reviews, bevestigingen, rapporten, zones, voorkeuren, pushtokens, moderatierecords.</td>
+<td>EU West (Ierland), gratis plan. De standaard gegevensverwerkingstermen van Supabase gelden; we hebben geen ondertekende maatwerkovereenkomst voor gegevensverwerking. Het gratis plan heeft geen automatische back-ups en het project kan na inactiviteit pauzeren.</td>
+</tr>
+<tr>
+<td>Google Firebase Cloud Messaging</td>
+<td>Pushlevering. Verwerker.</td>
+<td>FCM-token, platform, appversie en een melding met alleen gegevens (type, haltenaam en -ID, alert-ID).</td>
+<td>Google; doorgiften onder de voorwaarden en waarborgen van Google.</td>
+</tr>
+<tr>
+<td>OpenStreetMap-tileservers</td>
+<td>Kaarttiles. Derde dienst, geen verwerker voor je accountgegevens.</td>
+<td>IP-adres en tileverzoeken; geen account-ID.</td>
+<td>OSM Foundation en zijn CDN; naamsvermelding vereist.</td>
+</tr>
+<tr>
+<td>Sentry (alleen wanneer ingeschakeld in de build)</td>
+<td>Foutdiagnose. Verwerker.</td>
+<td>Crash- of foutgebeurtenis, stacktrace, appversie, toestel- en besturingssysteemtype; geconfigureerd om geen account-ID of standaard-PII toe te voegen, met schermafbeeldingen, schermhiërarchie, URL-query&#39;s en inhoud van verzoeken uitgeschakeld of gescrubd.</td>
+<td>Alleen wanneer foutdiagnose in de build is ingeschakeld. De eerste Android-release schakelt ze niet in; een latere build kan dat wel. EU-regio en gegevensverwerkingstermen te bevestigen vóór inschakeling.</td>
+</tr>
+<tr>
+<td>Vercel</td>
+<td>Hosting voor <code>buzalert.site</code> en de juridische pagina&#39;s. Verwerker voor logs van de site.</td>
+<td>IP-adres, user agent, opgevraagde URL en standaard verzoeklogs.</td>
+<td>Vercel; doorgiften onder zijn voorwaarden en waarborgen.</td>
+</tr>
+<tr>
+<td>GitHub Actions</td>
+<td>Build- en test-CI. Buildinfrastructuur; geen productiegebruikersgegevens.</td>
+<td>Broncode, buildlogs en CI-secrets; geen productieaccountgegevens.</td>
+<td>GitHub; geen doorgifte van gebruikersgegevens bedoeld.</td>
+</tr>
+<tr>
+<td>Google Forms</td>
+<td>Extern feedbackformulier. Aparte Google-dienst.</td>
+<td>Wat je kiest in te vullen; de app verstuurt niets.</td>
+<td>De voorwaarden en het privacybeleid van Google gelden zodra je de app verlaat. Antwoorden worden maximaal 12 maanden bewaard.</td>
+</tr>
+<tr>
+<td>Appstores (Google Play, Apple App Store)</td>
+<td>Distributie en store-diensten. Aparte verwerkingsverantwoordelijken voor hun eigen gegevens.</td>
+<td>Installatie-, store- en diagnostische gegevens onder hun beleid; geen betalingsgegevens omdat de app gratis is.</td>
+<td>Voorwaarden van Google/Apple.</td>
+</tr>
+</tbody></table>
+<p>We kunnen gegevens ook openbaar maken als de wet dat vereist, als een rechtbank
+of autoriteit dat beveelt, of als we onze rechten, gebruikers of het publiek
+moeten beschermen. We delen geen gegevens met databrokers.</p>
+<p>Supabase Auth verstuurt accountbevestigingsmails via de e-mailprovider die in ons
+Supabase-project is geconfigureerd. De voorwaarden van Supabase gelden voor die
+levering.</p>
+<p>Onze contact- en privacymailbox wordt gehost door Google (Gmail). Als je ons
+mailt, verwerkt Google het bericht en je e-mailadres onder de voorwaarden en het
+privacybeleid van Google.</p>
+<h2>8. Internationale doorgiften</h2>
+<p>Supabase host de database in de EU West-regio (Ierland). Sommige
+dienstverleners zijn gevestigd in de Verenigde Staten of werken wereldwijd,
+waaronder Google, Sentry, Vercel en het OpenStreetMap-tile-CDN. Wanneer
+persoonsgegevens buiten de EER worden doorgegeven, baseren we ons op een
+adequaatheidsbesluit (waaronder het EU-VS Data Privacy Framework wanneer de
+provider gecertificeerd is) of de standaardcontractbepalingen van de Europese
+Commissie, samen met de gegevensverwerkingstermen van de provider.</p>
+<p>We geven geen exacte toestellocatie door omdat we die nooit verzamelen. De
+afgeronde cel van de kaartweergave wordt naar onze backend in de EU gestuurd;
+Sentry is geconfigureerd om locatievelden en URL-query&#39;s te scrubben wanneer het
+is ingeschakeld.</p>
+<h2>9. Bewaring, verwijdering en je keuzes</h2>
+<p>De tabel in rubriek 3 bevat de belangrijkste bewaartermijnen. Daarnaast:</p>
+<ul>
+<li><strong>Meldingen</strong> verlopen automatisch en worden na 14 dagen door een dagelijkse
+opruiming verwijderd, samen met hun bevestigingen, rapporten en regels in het
+meldingenlog.</li>
+<li><strong>Regels in het pushlog</strong> worden na 30 dagen verwijderd.</li>
+<li><strong>Limiettellers</strong> worden na 48 uur verwijderd.</li>
+<li><strong>Reviews</strong> blijven tot je je account verwijdert of wij ze verbergen of
+verwijderen. De huidige app laat je je review bijwerken maar niet afzonderlijk
+verwijderen; gebruik accountverwijdering of contacteer <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>
+als je ze wilt laten verwijderen.</li>
+<li><strong>Moderatierecords</strong> kunnen na accountverwijdering met pseudonieme ID&#39;s
+bewaard blijven voor veiligheid, verantwoording en beroepen, gedurende 12
+maanden. Daarna worden ze verwijderd tenzij nodig voor een lopend onderzoek of
+een juridische claim.</li>
+<li><strong>Feedbackantwoorden</strong> worden maximaal 12 maanden bewaard.</li>
+<li><strong>Het Supabase-gratisplan heeft geen automatische back-ups.</strong> Het project kan
+na inactiviteit pauzeren; zolang het gepauzeerd is, is de dienst niet
+beschikbaar tot ze wordt hervat. We baseren ons niet op back-ups om individuele
+accounts te herstellen.</li>
+<li><strong>Logs van dienstverleners</strong> worden volgens hun instellingen bewaard; we
+controleren de exacte termijn niet.</li>
+</ul>
+<p><strong>Verwijder je account in de app:</strong> Instellingen → Account → Account verwijderen.
+Dit verwijdert het Supabase-authenticatieaccount hard (inclusief een gekoppeld
+e-mailadres en wachtwoord) en je appgegevens: profiel, meldingen, bevestigingen,
+meldingsrapporten, reviews, reviewrapporten, zones, gevolgde haltes,
+voorkeuren, pushtokens, limiettellers en reputatiegebeurtenissen. Pseudonieme
+moderatie-auditregels kunnen tot 12 maanden bewaard blijven zoals hierboven
+beschreven. Verwijdering is definitief; verwijderde inhoud kan niet worden
+hersteld.</p>
+<p>Je kunt ook:</p>
+<ul>
+<li>meldingstypes, zones, budgetten en stille uren in de app aan- of uitzetten;</li>
+<li>locatie- of meldingstoestemming in je toestelinstellingen intrekken;</li>
+<li>bezwaar maken tegen verwerking op basis van gerechtvaardigde belangen, of ons
+vragen de verwerking te beperken;</li>
+<li>een kopie van je gegevens of een correctie vragen;</li>
+<li>contact opnemen met <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong> voor elk verzoek.</li>
+</ul>
+<h2>10. Beveiliging</h2>
+<p>Verbindingen met de backend gebruiken HTTPS en WSS. Schrijfacties van de app
+verlopen via server-side functies die de regels opnieuw controleren; de database
+gebruikt beveiliging op rijniveau; service-role-sleutels blijven op de server.
+Supabase Auth bewaart de wachtwoordhash; BuzAlert ontvangt of bewaart je platte
+wachtwoord niet. Ontwikkelaarstoegangscodes worden gehasht opgeslagen. Toegang
+tot moderatie en administratie is beperkt, en moderatoracties worden met
+pseudonieme ID&#39;s gelogd. We gebruiken limieten, validatie en misbruikdrempels om
+de dienst te beschermen.</p>
+<p>Geen enkel systeem is volledig veilig. Als een datalek waarschijnlijk een risico
+vormt voor je rechten en vrijheden, melden we het aan de toezichthoudende
+autoriteit zonder onnodige vertraging, binnen de termijnen die de wet vereist.
+Als het lek waarschijnlijk een hoog risico vormt, informeren we ook jou.</p>
+<h2>11. Je rechten</h2>
+<p>Als je je in de EER bevindt (of in een andere jurisdictie met vergelijkbare
+regels), heb je het recht om:</p>
+<ul>
+<li>je persoonsgegevens in te zien en een kopie te ontvangen;</li>
+<li>onjuiste gegevens te laten corrigeren;</li>
+<li>je gegevens te laten verwijderen (&quot;recht op vergetelheid&quot;);</li>
+<li>de verwerking te laten beperken;</li>
+<li>bezwaar te maken tegen verwerking op basis van gerechtvaardigde belangen;</li>
+<li>je gegevens in een overdraagbaar formaat te ontvangen;</li>
+<li>toestemming op elk moment in te trekken;</li>
+<li>een klacht in te dienen bij een toezichthoudende autoriteit.</li>
+</ul>
+<p>Om een recht uit te oefenen, contacteer <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>. We kunnen moeten
+verifiëren dat het verzoek bij je account hoort; voor een anoniem account kunnen
+we je vragen de verwijderingsroute in de app te gebruiken of je account-ID te
+geven. We antwoorden binnen één maand en kunnen de termijn met twee maanden
+verlengen voor complexe verzoeken, met uitleg waarom. Verzoeken zijn normaal
+gratis; we kunnen een redelijke vergoeding vragen voor kennelijk ongegronde of
+buitensporige verzoeken.</p>
+<p>Je rechten zijn niet absoluut. We kunnen gegevens bewaren waar de wet dat vereist,
+waar we ze nodig hebben om juridische claims vast te stellen of te verdedigen, of
+waar ze deel uitmaken van een moderatierecord. We leggen elke weigering uit.</p>
+<p>Je kunt een klacht indienen bij de Gegevensbeschermingsautoriteit (GBA),
+Drukpersstraat 35, 1000 Brussel, <code>contact@apd-gba.be</code>, of bij je lokale
+toezichthoudende autoriteit. Je kunt ook eerst contact met ons opnemen; we
+proberen het probleem op te lossen.</p>
+<h2>12. Leeftijd</h2>
+<p>Je moet minstens 13 jaar oud zijn om BuzAlert te gebruiken. We verzamelen niet
+bewust persoonsgegevens van kinderen onder 13. We voeren geen formele
+leeftijdsverificatie uit; we vragen gebruikers de minimumleeftijd te bevestigen.
+Als je vermoedt dat een kind onder 13 de app gebruikt, contacteer
+<strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong> en we verwijderen het account en de gegevens. Ben je onder
+18, gebruik de app dan met betrokkenheid en instemming van een ouder of voogd.</p>
+<h2>13. Wijzigingen aan dit beleid</h2>
+<p>We kunnen dit beleid bijwerken. De datum bovenaan en de versieregel tonen de
+huidige tekst. Voor materiële wijzigingen plaatsen we een kennisgeving in de app
+voordat ze van kracht worden en vragen we, waar de wet dat vereist, toestemming.
+Als je niet akkoord gaat, kun je de app stoppen te gebruiken en je account
+verwijderen. We bewaren vorige versies ter referentie en bezorgen ze op verzoek.</p>
+<h2>14. Taalversies</h2>
+<p>Dit beleid wordt gepubliceerd in het Engels, Nederlands en Frans. Alle drie de
+versies zijn gelijkelijk authentiek. Geen enkele taalversie krijgt automatisch
+voorrang. Bij een verschil contacteer je <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>; de versie die het
+toepasselijke consumentenrecht vereist, is van toepassing.</p>
+<h2>15. Contact</h2>
+<p>Privacyverzoeken: <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>
+Algemeen en moderatie: <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>
+Postadres: Team BeDevMI, Merelbeke-Melle, Oost-Vlaanderen, België</p>
+<h2>16. Geplande analytics (niet ingeschakeld)</h2>
+<p>PostHog EU Cloud is de gekozen provider voor privacyvriendelijke
+productanalytics. Het is <strong>niet ingeschakeld in deze release</strong>. Als we het
+inschakelen, gebeurt dat met toestemming en standaard uit, worden alleen anonieme
+productgebeurtenissen verzameld, en worden geen autocapture of session replay
+gebruikt. Het staat niet in de verwerkingstabel hierboven en maakt geen deel uit
+van de huidige data-safety-antwoorden. We werken dit beleid en de
+storeformulieren bij voordat we het inschakelen.</p>
+
+</section>
+<section class="legal-doc" data-lang="fr" hidden>
+<h1>BuzAlert — Politique de confidentialité</h1>
+<p>Dernière mise à jour: 5 décembre 2026 · Version 1.0,
+5 décembre 2026.</p>
+<h2>1. Qui sommes-nous</h2>
+<p>BuzAlert est une application communautaire permettant de signaler des
+événements de transport public aux arrêts de bus en Flandre, en Belgique. Elle
+est exploitée par <strong>Team BeDevMI</strong>, Merelbeke-Melle, Flandre-Orientale,
+Belgique (&quot;nous&quot;, &quot;notre&quot;). Contact confidentialité: <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>.</p>
+<p>Nous sommes le responsable du traitement des données personnelles décrites dans
+cette politique. Certains tiers nommés ci-dessous traitent des données selon
+leurs propres conditions (par exemple Google pour le formulaire de feedback
+externe, ou un app store pour ses propres données). BuzAlert n&#39;est pas affilié à
+De Lijn ni à aucune autre société de transport.</p>
+<p>Cette politique s&#39;applique à l&#39;application mobile BuzAlert et aux pages BuzAlert
+sur <code>buzalert.site</code>. Elle ne s&#39;applique pas aux sites tiers, aux app stores ni
+aux services auxquels vous accédez par des liens.</p>
+<h2>2. Version courte</h2>
+<ul>
+<li>Vous pouvez utiliser BuzAlert sans donner d&#39;adresse e-mail. Un compte anonyme
+est créé pour votre appareil.</li>
+<li>Vous pouvez facultativement lier une adresse e-mail et un mot de passe au même
+compte pour l&#39;utiliser sur plusieurs appareils. Nous ne fusionnons pas les
+comptes.</li>
+<li>Votre localisation exacte n&#39;est jamais téléchargée. Les résultats à proximité
+utilisent le centre de la carte, arrondi à une cellule d&#39;environ 153 m. Il
+s&#39;agit d&#39;une localisation approximative, utilisée uniquement pour la requête
+et non stockée comme localisation de l&#39;utilisateur.</li>
+<li>Les alertes et les avis sont du contenu communautaire public. N&#39;y mettez pas de
+données personnelles.</li>
+<li>Nous ne vendons pas de données, n&#39;affichons pas de publicités, n&#39;utilisons pas
+d&#39;identifiant publicitaire et ne vous suivons pas entre applications ou sites.</li>
+<li>Vous pouvez supprimer votre compte et vos données dans l&#39;application. Des
+lignes d&#39;audit de modération pseudonymes peuvent être conservées jusqu&#39;à
+12 mois.</li>
+<li>Nous utilisons des prestataires pour faire fonctionner le service: Supabase
+(EU West, Irlande; plan gratuit), Google Firebase Cloud Messaging, serveurs de
+tuiles OpenStreetMap, Vercel et GitHub Actions, et Sentry uniquement lorsque
+les diagnostics d&#39;erreur sont activés dans la version.</li>
+</ul>
+<p>Ce résumé ne remplace pas le reste de la politique.</p>
+<h2>3. Données que nous traitons</h2>
+<table>
+<thead>
+<tr>
+<th>Données</th>
+<th>Contenu</th>
+<th>Finalité</th>
+<th>Base juridique</th>
+<th>Conservation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Compte et connexion</td>
+<td>ID de compte anonyme; jeton de session sur votre appareil; si vous liez un e-mail: adresse e-mail et hachage du mot de passe chez Supabase Auth.</td>
+<td>Créer et sécuriser votre compte; vous connecter; rattacher vos alertes, avis et paramètres au même compte.</td>
+<td>Contrat.</td>
+<td>Jusqu&#39;à la suppression de votre compte. Le jeton de session reste sur votre appareil jusqu&#39;à votre déconnexion ou son expiration.</td>
+</tr>
+<tr>
+<td>Alertes</td>
+<td>Type (contrôleur, parti, ne circule pas, autre); arrêt; coordonnées publiques de l&#39;arrêt et cellules geohash; horodatages; statut; compteurs de confirmations et de signalements; direction, ligne et note facultatives; nombre de contrôleurs et apparence générale.</td>
+<td>Afficher des alertes limitées dans le temps sur la carte; calculer la confiance; permettre aux utilisateurs de confirmer ou de signaler; modérer les abus.</td>
+<td>Contrat; intérêts légitimes (confiance et sécurité).</td>
+<td>Actives pendant 20/10/45/30 minutes selon le type; lignes supprimées après 14 jours.</td>
+</tr>
+<tr>
+<td>Confirmations et signalements d&#39;alertes</td>
+<td>ID d&#39;alerte, ID de compte, motif de confirmation ou de signalement, note de signalement facultative, horodatage, statut du signalement.</td>
+<td>Permettre de confirmer une alerte; de signaler les alertes fausses ou inappropriées; appliquer les seuils et la modération.</td>
+<td>Contrat; intérêts légitimes (confiance et sécurité).</td>
+<td>Supprimés avec l&#39;alerte (au plus tard 14 jours après sa création) ou avec votre compte, si cela intervient plus tôt.</td>
+</tr>
+<tr>
+<td>Avis et signalements d&#39;avis</td>
+<td>1–5 étoiles, nom d&#39;affichage public, texte public facultatif, horodatages; signalements d&#39;avis (motif, ID du signaleur, statut).</td>
+<td>Fournir des avis publics; permettre de signaler les abus; modérer les avis.</td>
+<td>Contrat (avis); intérêts légitimes (modération et sécurité).</td>
+<td>Un avis jusqu&#39;à la suppression de votre compte ou jusqu&#39;à ce que nous le masquions ou le supprimions. Signalements jusqu&#39;à leur traitement, la suppression de l&#39;avis ou de votre compte.</td>
+</tr>
+<tr>
+<td>Paramètres de notification, zones et push</td>
+<td>Zones province, ville, rayon et point sur la carte (votre point est arrondi à environ 1 km); arrêts suivis; interrupteurs de type; budgets horaire et quotidien; heures calmes; jeton FCM, plateforme et version de l&#39;app; journal des notifications envoyées.</td>
+<td>Livrer uniquement les alertes demandées; éviter les push en double ou excessives; appliquer les budgets et les heures calmes.</td>
+<td>Consentement (autorisation de notification et vos choix); contrat (livraison).</td>
+<td>Paramètres et zones jusqu&#39;à leur suppression ou la suppression de votre compte. Jeton push jusqu&#39;à invalidation ou suppression du compte. Journal 30 jours.</td>
+</tr>
+<tr>
+<td>Localisation approximative pour les résultats à proximité</td>
+<td>Centre de votre vue carte, arrondi à une cellule geohash d&#39;environ 153 m, envoyé avec votre ID de compte.</td>
+<td>Renvoyer les arrêts et alertes proches de la zone consultée; appliquer la limite de requêtes à proximité.</td>
+<td>Contrat (la fonction demandée). L&#39;autorisation de localisation de l&#39;appareil elle-même est un consentement au niveau du système.</td>
+<td>Localisation approximative, utilisée comme données de requête éphémères. Non stockée comme localisation de l&#39;utilisateur. Les journaux des prestataires peuvent encore traiter l&#39;adresse IP et les métadonnées de requête pendant leurs périodes standard.</td>
+</tr>
+<tr>
+<td>Compteurs de limitation</td>
+<td>ID de compte, type de compteur, début de fenêtre, nombre.</td>
+<td>Prévenir le spam, le flooding, le scraping et les abus.</td>
+<td>Intérêts légitimes (sécurité et prévention des abus).</td>
+<td>48 heures.</td>
+</tr>
+<tr>
+<td>Réputation</td>
+<td>Score privé (0–100, neutre 50) et événements en ajout seul, jamais modifiés (ID utilisateur, ID d&#39;alerte facultatif, changement, motif, horodatage). Non affiché aux autres utilisateurs.</td>
+<td>Pondérer les confirmations selon la fiabilité du signalement; réduire l&#39;effet des comptes abusifs. Pas de bannissement automatique.</td>
+<td>Intérêts légitimes (confiance et sécurité).</td>
+<td>Jusqu&#39;à la suppression de votre compte; les événements sont supprimés avec le compte.</td>
+</tr>
+<tr>
+<td>Dossiers de modération</td>
+<td>ID de modérateur, action, type et ID de cible, motif facultatif, horodatage; ID de compte pseudonymes, pas d&#39;e-mail.</td>
+<td>Auditer les actions de modération; responsabilité; traiter les recours et les abus.</td>
+<td>Intérêts légitimes (sécurité et responsabilité); obligation légale le cas échéant.</td>
+<td>12 mois, puis supprimés sauf nécessité pour une enquête en cours ou une réclamation juridique.</td>
+</tr>
+<tr>
+<td>Accès développeur (le cas échéant)</td>
+<td>ID de code utilisé, votre ID de compte, horodatage; les codes sont stockés sous forme hachée.</td>
+<td>Contrôler l&#39;accès aux outils développeur; empêcher la réutilisation des codes.</td>
+<td>Contrat; intérêts légitimes (contrôle d&#39;accès).</td>
+<td>Jusqu&#39;à la suppression de votre compte ou la suppression ou révocation du code.</td>
+</tr>
+<tr>
+<td>Diagnostics d&#39;erreur (uniquement si activés dans la version)</td>
+<td>Événement de crash ou d&#39;erreur, trace de pile, version de l&#39;app, type d&#39;appareil et de système. Configuré pour ne pas joindre l&#39;ID de compte ni les données personnelles par défaut; captures d&#39;écran, hiérarchie des vues, requêtes URL et corps de requête désactivés ou nettoyés.</td>
+<td>Diagnostiquer les crashes et maintenir l&#39;app stable et sûre.</td>
+<td>Intérêts légitimes (stabilité et sécurité).</td>
+<td>Selon les paramètres du projet Sentry, confirmés avant activation. La première version Android n&#39;active pas les diagnostics d&#39;erreur; une version ultérieure peut le faire.</td>
+</tr>
+<tr>
+<td>Formulaire de feedback (externe)</td>
+<td>Ce que vous choisissez de soumettre dans le Google Form. L&#39;app n&#39;envoie aucune donnée de feedback.</td>
+<td>Recevoir et traiter votre feedback.</td>
+<td>Consentement / votre demande; les conditions de Google s&#39;appliquent au formulaire.</td>
+<td>Au maximum 12 mois, puis supprimés.</td>
+</tr>
+<tr>
+<td>Données techniques de connexion</td>
+<td>Adresse IP, user agent et métadonnées de requête traitées par Supabase, Google FCM, serveurs de tuiles OpenStreetMap, Vercel ou Sentry dans le cadre du fonctionnement normal du réseau.</td>
+<td>Fournir et sécuriser le service; diagnostiquer les pannes; prévenir les abus.</td>
+<td>Intérêts légitimes (sécurité et exploitation).</td>
+<td>Selon les paramètres de chaque prestataire; nous ne contrôlons pas la durée exacte.</td>
+</tr>
+</tbody></table>
+<p>Nous recevons la plupart de ces données de vous lorsque vous utilisez l&#39;app. Les
+données techniques de connexion et les diagnostics de crash proviennent de votre
+appareil et de nos prestataires. Nous n&#39;achetons pas de données personnelles et
+n&#39;en recevons pas de courtiers en données.</p>
+<p>Les autres utilisateurs voient les compteurs de confirmations et de signalements,
+pas qui a confirmé ou signalé. L&#39;auteur d&#39;une alerte n&#39;est pas affiché aux autres
+utilisateurs. Les dossiers de modération ne sont visibles que par les modérateurs
+autorisés.</p>
+<p>Le contenu des alertes peut mentionner incidemment du personnel ou d&#39;autres
+personnes. Nous demandons aux utilisateurs de n&#39;identifier personne. Nous nous
+appuyons sur notre intérêt légitime à fournir des informations communautaires sur
+le transport public et nous modérons les abus.</p>
+<h3>Ce que nous ne collectons pas</h3>
+<ul>
+<li><strong>Localisation exacte de l&#39;appareil.</strong> Les coordonnées GPS ou réseau brutes
+restent sur votre appareil. Nous ne recevons que la cellule de carte arrondie
+décrite ci-dessus.</li>
+<li><strong>Localisation en arrière-plan.</strong> L&#39;app ne demande pas la localisation en
+arrière-plan et ne vous suit pas lorsqu&#39;elle est fermée.</li>
+<li><strong>Contacts, calendrier, photos, vidéos, microphone ou caméra.</strong> L&#39;app ne
+demande pas ces autorisations.</li>
+<li><strong>Données de santé, de fitness, financières ou de paiement.</strong> L&#39;app n&#39;a pas de
+fonctions payantes ni de flux de paiement.</li>
+<li><strong>Identifiants publicitaires ou suivi entre applications.</strong> Pas d&#39;IDFA, GAID,
+SDK publicitaire, pixel de suivi ou invite ATT.</li>
+<li><strong>E-mails marketing.</strong> Si vous liez un e-mail, nous l&#39;utilisons pour la
+confirmation du compte, la récupération du compte lorsqu&#39;elle est activée et
+les messages de service, pas pour le marketing.</li>
+<li><strong>Cookies dans l&#39;app.</strong> L&#39;app n&#39;utilise pas de cookies. Les pages juridiques
+n&#39;utilisent actuellement pas de cookies publicitaires ou analytiques.</li>
+<li><strong>Données de feedback dans l&#39;app.</strong> L&#39;onglet feedback ouvre un Google Form
+externe; l&#39;app ne stocke aucune réponse.</li>
+<li><strong>Analytics produit actuel.</strong> PostHog EU Cloud est le prestataire choisi mais
+n&#39;est <strong>pas activé</strong> dans cette version. Il ne figure pas dans le tableau de
+traitement ci-dessus.</li>
+</ul>
+<h2>4. Pourquoi nous utilisons les données et sur quelle base</h2>
+<p><strong>Contrat (article 6.1.b du RGPD).</strong> Nous avons besoin de la plupart de ces
+données pour fournir le service demandé: le compte, les alertes, les
+confirmations, les signalements, les avis, les zones de notification, les
+préférences et la livraison des push. Si vous ne les fournissez pas, nous ne
+pouvons pas proposer ces fonctions.</p>
+<p><strong>Intérêts légitimes (article 6.1.f du RGPD).</strong> Nous utilisons les données pour
+prévenir le spam, la fraude et les abus; pour modérer le contenu; pour calculer
+une réputation privée et la confiance des alertes; pour sécuriser et déboguer le
+service; et pour établir ou défendre des réclamations juridiques. Nous mettons
+ces intérêts en balance avec vos droits. Vous pouvez vous y opposer à tout moment
+(voir section 11); nous arrêterons sauf si nous avons des motifs légitimes
+impérieux ou une nécessité légale de continuer.</p>
+<p><strong>Consentement (article 6.1.a du RGPD).</strong> Nous nous appuyons sur le consentement
+pour l&#39;autorisation de localisation de l&#39;appareil et, lorsque la loi l&#39;exige,
+pour les notifications push. Vous choisissez vos zones et types de notification
+et pouvez les désactiver. Vous pouvez retirer votre consentement dans les
+paramètres de l&#39;appareil (localisation et notifications) ou en modifiant vos
+choix de notification dans l&#39;app; le retrait ne remet pas en cause le traitement
+effectué avant celui-ci. Le feedback facultatif via le formulaire externe est
+fourni à votre demande.</p>
+<p><strong>Obligation légale (article 6.1.c du RGPD).</strong> Nous pouvons traiter des données
+lorsque nous devons respecter la loi, une décision de justice ou une demande
+légitime d&#39;une autorité, et conserver des registres de gestion des violations ou
+de modération lorsque la loi l&#39;exige.</p>
+<p>Nous n&#39;utilisons pas vos données pour la publicité, le marketing, le profilage
+publicitaire ou des décisions automatisées produisant des effets juridiques ou
+significatifs similaires. La réputation privée pondère la confiance des
+confirmations, mais les modérateurs décident des suppressions, suspensions et
+bannissements; il n&#39;y a pas de bannissement automatique fondé sur le score.</p>
+<h2>5. Localisation et résultats à proximité</h2>
+<p>L&#39;app demande l&#39;autorisation de localisation au premier plan pour afficher votre
+position sur la carte et centrer les résultats à proximité. Si vous refusez ou
+retirez l&#39;autorisation, vous pouvez utiliser la carte manuellement; les résultats
+à proximité suivent alors la zone de la carte.</p>
+<p>Vos coordonnées exactes restent sur votre appareil. Lorsque vous chargez des
+arrêts ou des alertes à proximité, l&#39;app envoie le centre de la vue carte,
+arrondi à une cellule geohash d&#39;environ 153 m, avec votre ID de compte. Nous
+utilisons cette cellule pour répondre à la requête et appliquer la limite de
+requêtes à proximité. Il s&#39;agit d&#39;une localisation approximative. Ce sont des
+données de requête éphémères: nous ne les écrivons pas dans une table
+d&#39;historique de localisation, nous ne les stockons pas comme localisation de
+l&#39;utilisateur et nous ne les utilisons pas pour établir un profil de vos
+déplacements. Les journaux des prestataires peuvent encore traiter l&#39;adresse IP
+et les métadonnées de requête pendant leurs périodes standard, comme décrit à la
+section 7.</p>
+<p>Les alertes correspondent aux coordonnées publiques de l&#39;arrêt de bus, arrondies
+à la cellule de l&#39;arrêt, et non à votre position. Si vous choisissez une zone de
+notification par point sur la carte, l&#39;app arrondit ce point à environ 1 km avant
+de le stocker. Une zone point est un lieu que vous avez choisi, pas un
+enregistrement de la localisation de votre appareil.</p>
+<h2>6. Contenu public et avis</h2>
+<p>Les alertes sont visibles par les utilisateurs à proximité et peuvent être
+affichées sur la carte et dans les fenêtres d&#39;alerte de l&#39;app. Les avis sont
+publics: les autres utilisateurs voient votre note, votre nom d&#39;affichage et le
+texte de votre avis, et nous pouvons afficher les avis sur <code>buzalert.site</code>. Votre
+nom d&#39;affichage est public; vous pouvez utiliser un pseudonyme. N&#39;utilisez pas
+votre nom complet, votre adresse e-mail, votre numéro de téléphone, votre adresse
+ou d&#39;autres données personnelles dans le contenu public.</p>
+<p>Les avis sont validés pour refuser les liens, les adresses e-mail et les numéros
+de téléphone. Nous pouvons supprimer ou masquer le contenu qui enfreint ces
+règles, et vous pouvez signaler des avis et des alertes dans l&#39;app. Le contenu
+public peut être copié ou indexé par d&#39;autres. Si vous supprimez votre compte,
+nous retirons votre contenu du service, mais nous ne pouvons pas supprimer les
+copies que d&#39;autres ont déjà faites.</p>
+<h2>7. Avec qui nous partageons les données</h2>
+<p>Nous utilisons des prestataires pour faire fonctionner BuzAlert. Ils traitent les
+données sur nos instructions ou selon leurs propres conditions, comme indiqué.
+Nous ne vendons pas de données personnelles et ne les partageons pas pour de la
+publicité comportementale transcontextuelle.</p>
+<table>
+<thead>
+<tr>
+<th>Prestataire</th>
+<th>Rôle</th>
+<th>Données</th>
+<th>Localisation et transfert</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Supabase</td>
+<td>Base de données, authentification, temps réel et Edge Functions. Sous-traitant.</td>
+<td>ID de compte, e-mail et hachage du mot de passe (Auth), alertes, avis, confirmations, signalements, zones, préférences, jetons push, dossiers de modération.</td>
+<td>EU West (Irlande), plan gratuit. Les conditions standard de traitement des données de Supabase s&#39;appliquent; nous n&#39;avons pas d&#39;accord sur mesure signé pour le traitement des données. Le plan gratuit n&#39;a pas de sauvegardes automatiques et le projet peut se mettre en pause après inactivité.</td>
+</tr>
+<tr>
+<td>Google Firebase Cloud Messaging</td>
+<td>Livraison push. Sous-traitant.</td>
+<td>Jeton FCM, plateforme, version de l&#39;app et contenu de notification limité aux données (type, nom et ID de l&#39;arrêt, ID d&#39;alerte).</td>
+<td>Google; transferts selon les conditions et garanties de Google.</td>
+</tr>
+<tr>
+<td>Serveurs de tuiles OpenStreetMap</td>
+<td>Tuiles de carte. Service tiers, pas un sous-traitant pour les données de votre compte.</td>
+<td>Adresse IP et requêtes de tuiles; pas d&#39;ID de compte.</td>
+<td>OSM Foundation et son CDN; attribution requise.</td>
+</tr>
+<tr>
+<td>Sentry (uniquement si activé dans la version)</td>
+<td>Diagnostics d&#39;erreur. Sous-traitant.</td>
+<td>Événement de crash ou d&#39;erreur, trace de pile, version de l&#39;app, type d&#39;appareil et de système; configuré pour ne pas joindre l&#39;ID de compte ni les données personnelles par défaut, captures d&#39;écran, hiérarchie des vues, requêtes URL et corps désactivés ou nettoyés.</td>
+<td>Uniquement lorsque les diagnostics d&#39;erreur sont activés dans la version. La première version Android ne les active pas; une version ultérieure peut le faire. Région UE et conditions de traitement des données à confirmer avant activation.</td>
+</tr>
+<tr>
+<td>Vercel</td>
+<td>Hébergement de <code>buzalert.site</code> et des pages juridiques. Sous-traitant pour les journaux du site.</td>
+<td>Adresse IP, user agent, URL demandée et journaux de requêtes standard.</td>
+<td>Vercel; transferts selon ses conditions et garanties.</td>
+</tr>
+<tr>
+<td>GitHub Actions</td>
+<td>CI de build et de test. Infrastructure de build; pas de données de production.</td>
+<td>Code source, journaux de build et secrets CI; pas de données de compte de production.</td>
+<td>GitHub; aucun transfert de données utilisateur prévu.</td>
+</tr>
+<tr>
+<td>Google Forms</td>
+<td>Formulaire de feedback externe. Service Google distinct.</td>
+<td>Ce que vous choisissez de soumettre; l&#39;app n&#39;envoie rien.</td>
+<td>Les conditions et la politique de confidentialité de Google s&#39;appliquent dès que vous quittez l&#39;app. Les réponses sont conservées au maximum 12 mois.</td>
+</tr>
+<tr>
+<td>App stores (Google Play, Apple App Store)</td>
+<td>Distribution et services de store. Responsables distincts pour leurs propres données.</td>
+<td>Données d&#39;installation, de store et de diagnostic selon leurs politiques; pas de données de paiement car l&#39;app est gratuite.</td>
+<td>Conditions Google/Apple.</td>
+</tr>
+</tbody></table>
+<p>Nous pouvons également divulguer des données si la loi l&#39;exige, si un tribunal ou
+une autorité l&#39;ordonne, ou si nous devons protéger nos droits, les utilisateurs
+ou le public. Nous ne partageons pas de données avec des courtiers en données.</p>
+<p>Supabase Auth envoie les e-mails de confirmation de compte via le fournisseur
+d&#39;e-mail configuré dans notre projet Supabase. Les conditions de Supabase
+s&#39;appliquent à cette livraison.</p>
+<p>Notre boîte de contact et de confidentialité est hébergée par Google (Gmail). Si
+vous nous écrivez, Google traite le message et votre adresse e-mail selon les
+conditions et la politique de confidentialité de Google.</p>
+<h2>8. Transferts internationaux</h2>
+<p>Supabase héberge la base de données dans la région EU West (Irlande). Certains
+prestataires sont établis aux États-Unis ou opèrent mondialement, notamment
+Google, Sentry, Vercel et le CDN des tuiles OpenStreetMap. Lorsque des données
+personnelles sont transférées hors de l&#39;EEE, nous nous appuyons sur une décision
+d&#39;adéquation (y compris le cadre de protection des données UE-États-Unis lorsque
+le prestataire est certifié) ou sur les clauses contractuelles types de la
+Commission européenne, avec les conditions de traitement des données du
+prestataire.</p>
+<p>Nous ne transférons pas la localisation exacte de l&#39;appareil car nous ne la
+collectons jamais. La cellule de vue arrondie est envoyée à notre backend hébergé
+dans l&#39;UE; Sentry est configuré pour nettoyer les champs de localisation et les
+requêtes URL lorsqu&#39;il est activé.</p>
+<h2>9. Conservation, suppression et vos choix</h2>
+<p>Le tableau de la section 3 indique les principales durées de conservation. En
+outre:</p>
+<ul>
+<li><strong>Les alertes</strong> expirent automatiquement et sont supprimées après 14 jours par
+un nettoyage quotidien, avec leurs confirmations, signalements et lignes du
+journal de notifications.</li>
+<li><strong>Les lignes du journal push</strong> sont supprimées après 30 jours.</li>
+<li><strong>Les compteurs de limitation</strong> sont supprimés après 48 heures.</li>
+<li><strong>Les avis</strong> restent jusqu&#39;à la suppression de votre compte ou jusqu&#39;à ce que
+nous les masquions ou les supprimions. L&#39;app actuelle permet de mettre à jour
+votre avis mais pas de le supprimer séparément; utilisez la suppression du
+compte ou contactez <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong> si vous souhaitez le faire
+supprimer.</li>
+<li><strong>Les dossiers de modération</strong> peuvent rester après la suppression du compte
+avec des ID pseudonymes, pour la sécurité, la responsabilité et les recours,
+pendant 12 mois. Ils sont ensuite supprimés sauf nécessité pour une enquête en
+cours ou une réclamation juridique.</li>
+<li><strong>Les réponses au feedback</strong> sont conservées au maximum 12 mois.</li>
+<li><strong>Le plan gratuit Supabase n&#39;a pas de sauvegardes automatiques.</strong> Le projet
+peut se mettre en pause après inactivité; pendant la pause, le service est
+indisponible jusqu&#39;à sa reprise. Nous ne nous appuyons pas sur des sauvegardes
+pour restaurer des comptes individuels.</li>
+<li><strong>Les journaux des prestataires</strong> sont conservés selon leurs paramètres; nous
+ne contrôlons pas la durée exacte.</li>
+</ul>
+<p><strong>Supprimez votre compte dans l&#39;app:</strong> Paramètres → Compte → Supprimer le compte.
+Cela supprime définitivement le compte d&#39;authentification Supabase (y compris un e-mail et
+un mot de passe liés) et vos données d&#39;app: profil, alertes, confirmations,
+signalements d&#39;alertes, avis, signalements d&#39;avis, zones, arrêts suivis,
+préférences, jetons push, compteurs de limitation et événements de réputation.
+Des lignes d&#39;audit de modération pseudonymes peuvent rester jusqu&#39;à 12 mois comme
+décrit ci-dessus. La suppression est définitive; le contenu supprimé ne peut pas
+être restauré.</p>
+<p>Vous pouvez aussi:</p>
+<ul>
+<li>activer ou désactiver les types de notification, zones, budgets et heures
+calmes dans l&#39;app;</li>
+<li>retirer l&#39;autorisation de localisation ou de notification dans les paramètres
+de votre appareil;</li>
+<li>vous opposer au traitement fondé sur des intérêts légitimes ou demander sa
+limitation;</li>
+<li>demander une copie de vos données ou une correction;</li>
+<li>contacter <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong> pour toute demande.</li>
+</ul>
+<h2>10. Sécurité</h2>
+<p>Les connexions au backend utilisent HTTPS et WSS. Les écritures des clients
+passent par des fonctions côté serveur qui revérifient les règles; la base de
+données utilise la sécurité au niveau des lignes; les clés service-role restent
+sur le serveur. Supabase Auth conserve le hachage du mot de passe; BuzAlert ne
+reçoit ni ne stocke votre mot de passe en clair. Les codes d&#39;accès développeur
+sont stockés sous forme hachée. L&#39;accès à la modération et à l&#39;administration est
+restreint, et les actions des modérateurs sont journalisées avec des ID
+pseudonymes. Nous utilisons des limites, de la validation et des seuils d&#39;abus
+pour protéger le service.</p>
+<p>Aucun système n&#39;est totalement sûr. Si une violation est susceptible d&#39;entraîner
+un risque pour vos droits et libertés, nous la notifions à l&#39;autorité de contrôle
+sans délai injustifié, dans les délais prévus par la loi. Si la violation est
+susceptible d&#39;entraîner un risque élevé, nous vous en informons également.</p>
+<h2>11. Vos droits</h2>
+<p>Si vous êtes dans l&#39;EEE (ou une autre juridiction avec des règles similaires),
+vous avez le droit de:</p>
+<ul>
+<li>accéder à vos données personnelles et en recevoir une copie;</li>
+<li>faire corriger des données inexactes;</li>
+<li>faire supprimer vos données (droit à l&#39;oubli);</li>
+<li>faire limiter le traitement;</li>
+<li>vous opposer au traitement fondé sur des intérêts légitimes;</li>
+<li>recevoir vos données dans un format portable;</li>
+<li>retirer votre consentement à tout moment;</li>
+<li>introduire une réclamation auprès d&#39;une autorité de contrôle.</li>
+</ul>
+<p>Pour exercer un droit, contactez <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>. Nous pouvons devoir
+vérifier que la demande concerne votre compte; pour un compte anonyme, nous
+pouvons vous demander d&#39;utiliser la suppression dans l&#39;app ou de fournir votre
+ID de compte. Nous répondons dans un délai d&#39;un mois et pouvons le prolonger de
+deux mois pour les demandes complexes, en vous expliquant pourquoi. Les demandes
+sont normalement gratuites; nous pouvons facturer des frais raisonnables pour les
+demandes manifestement infondées ou excessives.</p>
+<p>Vos droits ne sont pas absolus. Nous pouvons conserver des données lorsque la loi
+l&#39;exige, lorsque nous en avons besoin pour établir ou défendre des réclamations
+juridiques, ou lorsqu&#39;elles font partie d&#39;un dossier de modération. Nous
+expliquons tout refus.</p>
+<p>Vous pouvez introduire une réclamation auprès de l&#39;Autorité de protection des
+données (APD), Rue de la Presse 35, 1000 Bruxelles, <code>contact@apd-gba.be</code>, ou
+auprès de votre autorité de contrôle locale. Vous pouvez aussi nous contacter
+d&#39;abord; nous tenterons de résoudre le problème.</p>
+<h2>12. Âge</h2>
+<p>Vous devez avoir au moins 13 ans pour utiliser BuzAlert. Nous ne collectons pas
+sciemment de données personnelles d&#39;enfants de moins de 13 ans. Nous ne procédons
+pas à une vérification formelle de l&#39;âge; nous demandons aux utilisateurs de
+confirmer l&#39;âge minimum. Si vous pensez qu&#39;un enfant de moins de 13 ans utilise
+l&#39;app, contactez <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong> et nous supprimerons le compte et les
+données. Si vous avez moins de 18 ans, utilisez l&#39;app avec l&#39;implication et
+l&#39;accord d&#39;un parent ou tuteur.</p>
+<h2>13. Modifications de cette politique</h2>
+<p>Nous pouvons mettre à jour cette politique. La date en haut et la ligne de
+version indiquent le texte actuel. Pour les changements importants, nous
+publions un avis dans l&#39;app avant leur entrée en vigueur et, lorsque la loi
+l&#39;exige, nous demandons le consentement. Si vous n&#39;êtes pas d&#39;accord, vous pouvez
+cesser d&#39;utiliser l&#39;app et supprimer votre compte. Nous conservons les versions
+précédentes pour référence et les fournissons sur demande.</p>
+<h2>14. Versions linguistiques</h2>
+<p>Cette politique est publiée en anglais, néerlandais et français. Les trois
+versions font également foi. Aucune version linguistique n&#39;est automatiquement
+prioritaire. En cas de divergence, contactez <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>; la version
+exigée par le droit applicable de la consommation s&#39;applique.</p>
+<h2>15. Contact</h2>
+<p>Demandes de confidentialité: <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>
+Contact général et modération: <strong><a href="mailto:bedevmi@gmail.com">bedevmi@gmail.com</a></strong>
+Adresse postale: Team BeDevMI, Merelbeke-Melle, Flandre-Orientale, Belgique</p>
+<h2>16. Analytics prévus (non activés)</h2>
+<p>PostHog EU Cloud est le prestataire choisi pour des analytics produit respectueux
+de la vie privée. Il n&#39;est <strong>pas activé dans cette version</strong>. Si nous l&#39;activons,
+il sera soumis au consentement et désactivé par défaut, collectera uniquement des
+événements produit anonymes et n&#39;utilisera ni autocapture ni session replay. Il
+ne figure pas dans le tableau de traitement ci-dessus et ne fait pas partie des
+réponses data safety actuelles. Nous mettrons à jour cette politique et les
+formulaires du store avant de l&#39;activer.</p>
+
+</section>
+</main>
+<footer>
+  <span>© 2026 Team BeDevMI</span>
+  <span><a href="/legal/privacy">Privacy</a> · <a href="/legal/terms">Terms</a> · <a href="/legal/licenses">Licenses</a> · <a href="/legal/delete-account">Delete account</a></span>
+</footer>
+<script>
+(function () {
+  var select = document.getElementById('lang-select');
+  var docs = Array.prototype.slice.call(document.querySelectorAll('.legal-doc'));
+  function apply(lang) {
+    var supported = docs.some(function (d) { return d.dataset.lang === lang; });
+    if (!supported) lang = 'en';
+    docs.forEach(function (d) { d.hidden = d.dataset.lang !== lang; });
+    select.value = lang;
+    document.documentElement.lang = lang;
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('ba_lang'); } catch (e) {}
+  var query = new URLSearchParams(location.search).get('lang');
+  var browser = (navigator.language || 'en').slice(0, 2);
+  apply(query || saved || browser || 'en');
+  select.addEventListener('change', function () {
+    apply(select.value);
+    try { localStorage.setItem('ba_lang', select.value); } catch (e) {}
+    var url = new URL(location.href);
+    url.searchParams.set('lang', select.value);
+    history.replaceState(null, '', url);
+  });
+})();
+</script>
+</body>
+</html>
